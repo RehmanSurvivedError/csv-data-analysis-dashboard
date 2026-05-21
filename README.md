@@ -145,7 +145,7 @@ This project demonstrates:
 **Abdul Rehman**
 
 - 💼 Aspiring Data Analyst / Python Developer  
-- 🚀 Building real-world Python projects for internships  
+- 🚀 Building real-world Python projects
 
 ---
 
